@@ -1,0 +1,4 @@
+ocr_pipeline/.venv/
+ocr_pipeline/__pycache__/
+ocr_pipeline/*.pyc
+ocr_pipeline/data/output/*
